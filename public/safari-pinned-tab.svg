@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 63200 63200" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd">
+  <defs>
+    <style>
+      .fil1{fill:#d6c4ae;fill-rule:nonzero}
+    </style>
+  </defs>
+  <g id="Layer_x0020_1">
+    <path fill="none" d="M0 0h63200v63200H0z"/>
+    <g id="_2289537800288">
+      <path class="fil1" d="M38019 31600 25180 61492h4593c4852 0 9238-2890 11153-7349l9683-22544H38019v1z"/>
+      <path class="fil1" d="M63200 31600 53432 9027c-1922-4443-6299-7319-11140-7319h-4616l12933 29893h12591v-1zM12839 31600 0 61492h4593c4852 0 9238-2890 11153-7349l9683-22544H12839v1z"/>
+      <path class="fil1" d="M38019 31600 28252 9027c-1922-4443-6299-7319-11140-7319h-4616l12933 29893h12590v-1z"/>
+    </g>
+  </g>
+</svg>
