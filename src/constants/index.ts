@@ -1,8 +1,8 @@
 export default {
-  name: 'Artisan Theory Company',
-  description: 'Artisan Theory Company',
-  keywords: 'Cookware, Kitchenware, Flatware',
-  url: 'https://artisantheorycompany.com/',
+  name: 'Arcelia International',
+  description: 'Arcelia International',
+  keywords: 'comprehensive branding, digital marketing, fulfillment services',
+  url: 'https://arcelia.co.id/',
   author: 'Mohamad Ramdan',
   color: {
     primary: '#006744',

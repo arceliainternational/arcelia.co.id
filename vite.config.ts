@@ -24,9 +24,9 @@ export default defineConfig({
       ],
       manifest: {
         id: '/', // https://developer.chrome.com/blog/pwa-manifest-id/
-        name: 'Artisan Theory Company',
-        short_name: 'ATC',
-        description: 'Artisan Theory Company',
+        name: 'Arcelia International',
+        short_name: 'Arcelia',
+        description: 'Arcelia International',
         theme_color: '#006744',
         background_color: '#ffffff', // warna startup bg android app
         icons: [

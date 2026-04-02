@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://artisantheorycompany.com/sitemap.xml
+Sitemap: https://arcelia.co.id/sitemap.xml
