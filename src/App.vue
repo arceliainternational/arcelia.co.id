@@ -35,9 +35,7 @@ onMounted(() => {
     <Logo />
   </div>
   <div id="comingSoon" title="Coming Soon">
-    <a title="Get to know us" target="_blank" href="http://drive.google.com/file/d/11dwdYs0gdlLVrJB1aLGOxDFJ6Ayh6Pr_/view?usp=drive_link">
-      <ComingSoon v-if="styleLoaded && uiReady" />
-    </a>
+    <ComingSoon v-if="styleLoaded && uiReady" />
   </div>
 
   <Style @ready="styleReady" />

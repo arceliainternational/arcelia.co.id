@@ -1,6 +1,6 @@
 :root {
-  --primary: #006744;
-  --secondary: #194B46;
+  --primary: #3D3D3D;
+  --secondary: #808080;
 }
 
 *, :after, :before {
@@ -47,7 +47,7 @@ body {
 }
 
 #comingSoon {
-  $height: 1.0rem;
+  $height: 1.5rem;
   color: var(--secondary);
   font-size: $height;
   font-weight: 600;
